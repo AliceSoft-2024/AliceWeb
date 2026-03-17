@@ -1,0 +1,34 @@
+{
+  "name": "alicesoft-web",
+  "version": "0.1.0",
+  "private": true,
+  "scripts": {
+    "dev": "next dev",
+    "build": "next build",
+    "start": "next start",
+    "lint": "next lint",
+    "typecheck": "tsc --noEmit",
+    "format": "prettier --write . || true",
+    "lhci": "lhci autorun --config=lighthouserc.json",
+    "audit:axe": "node scripts/run-axe.js"
+  },
+  "dependencies": {
+    "framer-motion": "^12.23.26",
+    "next": "16.1.1",
+    "react": "19.2.3",
+    "react-dom": "19.2.3"
+  },
+  "devDependencies": {
+    "@tailwindcss/postcss": "^4",
+    "@types/node": "^20",
+    "@types/react": "^19",
+    "@types/react-dom": "^19",
+    "babel-plugin-react-compiler": "1.0.0",
+    "eslint": "^9",
+    "eslint-config-next": "16.1.1",
+    "tailwindcss": "^4",
+    "typescript": "^5",
+    "puppeteer-core": "^21.3.8",
+    "axe-core": "^4.8.2"
+  }
+}
